@@ -1,2 +1,2 @@
-# vanilla-ai-content-design.github.io
-Content Design, Conversational AI, Prompt Engineering and Technical Knowledge Base.
+# Vanilla AI Content Design V4
+Upload archive contents to repository root, preserving folders and .nojekyll. No CMS or build step. V4 preserves V3 and adds eight Portuguese articles with English catalog titles. Original markdown is retained in sources/. Titles assigned editorially where absent. English article translations are pending. The two PDFs are Portuguese. Not recovered in full: conversational memory, smaller/faster models, standalone article Do guia de linguagem ao system prompt (related PDFs included). Other unspecified original titles may remain missing. Work section remains empty.
