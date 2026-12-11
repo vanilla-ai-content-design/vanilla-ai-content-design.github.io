@@ -1,0 +1,54 @@
+backend:
+  name: github
+  repo: vanilla-ai-content-design/vanilla-ai-content-design.github.io
+  branch: main
+  base_url: https://vanilla-cms-auth.conteudos-mari.workers.dev
+  auth_endpoint: auth
+
+site_url: https://vanilla-ai-content-design.github.io
+display_url: https://vanilla-ai-content-design.github.io
+
+locale: pt
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "articles"
+    label: "Artigos"
+    label_singular: "Artigo"
+    folder: "articles"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Idioma", name: "language", widget: "select", options: ["en", "pt"]}
+      - {label: "Categoria", name: "category", widget: "select", options: ["Content Design", "Conversational AI", "Prompt Engineering", "LLM Evaluation", "Knowledge Engineering", "Product Operations", "Computational Linguistics"]}
+      - {label: "Data de publicação", name: "date", widget: "datetime"}
+      - {label: "Resumo", name: "description", widget: "text"}
+      - {label: "Imagem de capa", name: "image", widget: "image", required: false}
+      - {label: "Tags", name: "tags", widget: "list", required: false}
+      - {label: "Conteúdo", name: "body", widget: "markdown"}
+
+  - name: "documentation"
+    label: "Documentação técnica"
+    folder: "documentation"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Idioma", name: "language", widget: "select", options: ["en", "pt"]}
+      - {label: "Categoria", name: "category", widget: "string"}
+      - {label: "Resumo", name: "description", widget: "text"}
+      - {label: "Conteúdo", name: "body", widget: "markdown"}
+
+  - name: "projects"
+    label: "Estudos de caso"
+    folder: "projects"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Idioma", name: "language", widget: "select", options: ["en", "pt"]}
+      - {label: "Resumo", name: "description", widget: "text"}
+      - {label: "Conteúdo", name: "body", widget: "markdown"}
