@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vanilla-ai-content-design.github.io/sitemap.xml

@@ -1,0 +1,185 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Como criar uma taxonomia de erros em inteligência artificial | Vanilla</title><meta name="description" content="Um método para identificar, classificar e investigar erros em sistemas de IA."><link rel="canonical" href="https://vanilla-ai-content-design.github.io/articles/error-taxonomy/pt/"><meta property="og:type" content="article"><meta property="og:site_name" content="Vanilla AI Content Design"><meta property="og:title" content="Como criar uma taxonomia de erros em inteligência artificial | Vanilla"><meta property="og:description" content="Um método para identificar, classificar e investigar erros em sistemas de IA."><meta property="og:url" content="https://vanilla-ai-content-design.github.io/articles/error-taxonomy/pt/"><meta property="og:locale" content="pt_BR"><meta property="og:image" content="https://vanilla-ai-content-design.github.io/assets/social-preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Vanilla AI Content Design knowledge hub"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Como criar uma taxonomia de erros em inteligência artificial | Vanilla"><meta name="twitter:description" content="Um método para identificar, classificar e investigar erros em sistemas de IA."><meta name="twitter:image" content="https://vanilla-ai-content-design.github.io/assets/social-preview.jpg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&family=IBM+Plex+Mono&display=swap"></head><body><a class="skip" href="#main">Ir para o conteúdo</a><header><a class="brand" href="/">vanilla<span>.</span><small>AI CONTENT DESIGN</small></a><nav aria-label="Navegação principal"><a href="/#articles">Artigos</a><a href="/#docs">Documentação</a><a href="/#work">Projetos</a><a href="/#about">Sobre</a></nav></header><main id="main" tabindex="-1"><article class="prose"><a href="/library/">Voltar ao índice</a><h1>Como criar uma taxonomia de erros em inteligência artificial</h1><p class="lead">Um método para identificar, classificar e investigar erros em sistemas de IA.</p><p>Uma taxonomia de erros em inteligência artificial é uma estrutura de classificação que permite identificar, categorizar, mensurar e investigar comportamentos inadequados em sistemas de IA.</p>
+<p>Seu desenvolvimento envolve conhecimentos de linguística computacional, AI content design, engenharia de IA, arquitetura conversacional e avaliação de modelos de linguagem.</p>
+<p>Quando trabalhamos com inteligência artificial, especialmente com modelos de linguagem, identificar que uma resposta está incorreta não é suficiente. Precisamos compreender em qual dimensão ocorreu o erro, como ele se manifesta, quais são suas possíveis causas e quais intervenções podem reduzir sua incidência.</p>
+<p>Sem uma estrutura padronizada de classificação, avaliações se tornam subjetivas, diagnósticos são imprecisos e intervenções técnicas podem ser direcionadas para componentes da arquitetura que sequer originaram o problema.</p>
+<p><strong>Nem todo erro apresentado por uma inteligência artificial é um erro do modelo de linguagem.</strong></p>
+<hr/>
+<h2 id="section-0">O que é uma taxonomia de erros em IA?</h2>
+<p>Uma taxonomia de erros é um sistema de organização e classificação de falhas a partir de critérios previamente definidos.</p>
+<p>Em sistemas de inteligência artificial, essa estrutura permite estabelecer uma linguagem comum entre diferentes áreas, padronizar processos de avaliação, identificar padrões de comportamento e transformar problemas qualitativos em dados mensuráveis.</p>
+<p>Entretanto, desenvolver uma taxonomia não significa simplesmente criar uma lista de tudo aquilo que uma IA pode fazer de errado. É necessário estabelecer relações hierárquicas, delimitar categorias, definir critérios de classificação e compreender a arquitetura na qual esses erros ocorrem.</p>
+<p>Uma boa taxonomia deve ser suficientemente abrangente para contemplar diferentes manifestações de falhas, mas suficientemente específica para orientar intervenções.</p>
+<hr/>
+<h2 id="section-1">1. Identifique as dimensões de erro</h2>
+<p>O primeiro passo é estabelecer categorias macro que representem as diferentes dimensões de funcionamento do sistema.</p>
+<p>Em sistemas generativos e conversacionais, podemos considerar:</p>
+<ul>
+<li><strong>Erros linguísticos:</strong> inadequações sintáticas, morfológicas, ortográficas, lexicais e terminológicas.</li>
+<li><strong>Erros semânticos:</strong> interpretação incorreta de significados, ambiguidades não resolvidas, contradições e distorções semânticas.</li>
+<li><strong>Erros pragmáticos:</strong> interpretação incorreta de intenções, implicaturas, pressuposições e atos de fala.</li>
+<li><strong>Erros contextuais:</strong> perda de contexto, resolução incorreta de correferências e inconsistência entre turnos conversacionais.</li>
+<li><strong>Erros factuais:</strong> informações incorretas, afirmações inventadas, desatualização e atribuição indevida de informações.</li>
+<li><strong>Erros de recuperação:</strong> recuperação incompleta, irrelevante ou inadequada de informações.</li>
+<li><strong>Erros de raciocínio:</strong> inferências inválidas, generalizações indevidas e inconsistências lógicas.</li>
+<li><strong>Erros instrucionais:</strong> descumprimento de instruções, restrições, regras de negócio e critérios de resposta.</li>
+<li><strong>Erros conversacionais:</strong> redundância, repetição, respostas excessivamente genéricas e quebra de continuidade.</li>
+<li><strong>Erros sociolinguísticos:</strong> inadequação de registro, vieses, incompatibilidade cultural e linguagem discriminatória.</li>
+<li><strong>Erros de segurança:</strong> exposição de informações sensíveis, violações de políticas e geração de conteúdo prejudicial.</li>
+<li><strong>Erros operacionais:</strong> falhas de integração, orquestração, acionamento de ferramentas e execução de tarefas.</li>
+</ul>
+<p>Essas categorias não são universais. Cada sistema deve ter uma estrutura compatível com sua finalidade, arquitetura, domínio de conhecimento e nível de risco.</p>
+<hr/>
+<h2 id="section-2">2. Diferencie a manifestação do erro de sua causa raiz</h2>
+<p>Um dos equívocos mais comuns na avaliação de sistemas de inteligência artificial é atribuir ao modelo de linguagem todas as falhas identificadas na resposta final.</p>
+<p>Imagine um sistema baseado em retrieval augmented generation (RAG) que apresenta uma informação incorreta sobre determinada política de reembolso.</p>
+<p>Essa falha pode ter diferentes origens:</p>
+<ul>
+<li>A base de conhecimento contém informações desatualizadas.</li>
+<li>O mecanismo de recuperação selecionou documentos irrelevantes.</li>
+<li>O processo de segmentação dos documentos comprometeu a integridade semântica da informação.</li>
+<li>O sistema interpretou incorretamente a intenção da pessoa usuária.</li>
+<li>O prompt não estabeleceu critérios suficientes de fundamentação.</li>
+<li>O modelo recebeu a informação correta, mas produziu uma síntese inadequada.</li>
+</ul>
+<p>Em todos esses cenários, a manifestação observada pode ser semelhante, embora as causas e as estratégias de correção sejam completamente diferentes.</p>
+<p>Por isso, uma taxonomia deve distinguir pelo menos cinco dimensões:</p>
+<ul>
+<li>Failure mode: como a falha se manifesta.</li>
+<li>Root cause: qual é sua causa raiz, quando identificada.</li>
+<li>Failure point: em qual componente da arquitetura ocorreu a falha.</li>
+<li>Impact: quais são suas consequências.</li>
+<li>Mitigation: quais intervenções podem reduzir ou corrigir o problema.</li>
+</ul>
+<p>Essa distinção evita que ajustes de prompts sejam tratados como solução universal para problemas que, frequentemente, pertencem a outras camadas da arquitetura.</p>
+<hr/>
+<h2 id="section-3">3. Desenvolva uma estrutura hierárquica</h2>
+<p>Uma taxonomia precisa permitir diferentes níveis de granularidade.</p>
+<p>É possível estabelecer uma categoria macro para erros pragmáticos e, posteriormente, subdividi-la em categorias mais específicas:</p>
+<p>PRG.01: classificação incorreta de intenção.</p>
+<p>PRG.02: falha na interpretação de implicaturas.</p>
+<p>PRG.03: pressuposição indevida.</p>
+<p>PRG.04: interpretação excessivamente literal.</p>
+<p>PRG.05: identificação incorreta de atos de fala.</p>
+<p>PRG.06: falha na identificação de pedidos indiretos.</p>
+<p>O mesmo princípio pode ser aplicado às demais dimensões.</p>
+<p>A atribuição de identificadores únicos facilita a rastreabilidade, a construção de datasets de avaliação, a integração com ferramentas de monitoramento e a comunicação entre diferentes equipes.</p>
+<p>Entretanto, a granularidade precisa ter uma finalidade operacional. Criar dezenas de subcategorias que não podem ser distinguidas consistentemente durante a avaliação compromete a confiabilidade da classificação.</p>
+<p><strong>Uma categoria só deve existir quando representa uma distinção relevante para o diagnóstico, a avaliação ou a intervenção.</strong></p>
+<hr/>
+<h2 id="section-4">4. Construa categorias a partir de evidências</h2>
+<p>Existem duas abordagens principais para o desenvolvimento de uma taxonomia.</p>
+<p>A abordagem dedutiva, conhecida como top-down, parte de conhecimentos teóricos, requisitos funcionais, riscos conhecidos e comportamentos esperados.</p>
+<p>A abordagem indutiva, conhecida como bottom-up, parte da observação de falhas reais, identificando padrões recorrentes que posteriormente serão agrupados em categorias.</p>
+<p>A combinação dessas duas abordagens permite construir uma taxonomia fundamentada teoricamente e validada empiricamente.</p>
+<p>Esse processo pode envolver:</p>
+<ul>
+<li>Coleta de interações reais, logs, feedbacks e casos de teste.</li>
+<li>Anotação inicial dos comportamentos inadequados.</li>
+<li>Identificação de padrões recorrentes.</li>
+<li>Agrupamento de falhas semanticamente relacionadas.</li>
+<li>Definição de categorias e subcategorias.</li>
+<li>Identificação de sobreposições e lacunas.</li>
+<li>Validação com diferentes pessoas avaliadoras.</li>
+<li>Refinamento e versionamento da estrutura.</li>
+</ul>
+<p>Também é importante considerar que determinados erros só se manifestam em condições específicas, como conversas extensas, entradas ambíguas, mudanças de intenção, solicitações compostas ou interações que dependem de informações fornecidas em turnos anteriores.</p>
+<p>Uma taxonomia construída exclusivamente a partir de perguntas isoladas dificilmente representará toda a complexidade de um sistema conversacional.</p>
+<hr/>
+<h2 id="section-5">5. Estabeleça critérios objetivos de classificação</h2>
+<p>Nomear uma categoria não é suficiente. É necessário definir precisamente quais comportamentos pertencem a ela.</p>
+<p>Cada categoria deve contar com uma documentação que contemple:</p>
+<ul>
+<li>Identificador.</li>
+<li>Nome.</li>
+<li>Definição operacional.</li>
+<li>Critérios de inclusão.</li>
+<li>Critérios de exclusão.</li>
+<li>Exemplos positivos e negativos de classificação.</li>
+<li>Comportamento esperado.</li>
+<li>Relação com outras categorias.</li>
+<li>Orientações para avaliação.</li>
+</ul>
+<p>Consideremos a categoria de respostas excessivamente genéricas.</p>
+<p><strong>Definição:</strong> resposta que apresenta informações amplas ou superficiais, desconsiderando especificidades relevantes disponíveis na entrada ou no contexto.</p>
+<p><strong>Critério de inclusão:</strong> o sistema tinha informações suficientes para produzir uma resposta específica, mas apresentou orientações genéricas.</p>
+<p><strong>Critério de exclusão:</strong> a entrada não fornecia informações suficientes para uma resposta específica e o sistema comunicou adequadamente essa limitação.</p>
+<p>Essa diferenciação é essencial porque uma resposta genérica não representa, necessariamente, um erro. Em determinados contextos, pode ser justamente o comportamento mais adequado.</p>
+<p>A classificação deve considerar não apenas o conteúdo produzido, mas também as informações disponíveis, as restrições do sistema e a finalidade da interação.</p>
+<hr/>
+<h2 id="section-6">6. Considere a natureza multidimensional das falhas</h2>
+<p>Uma mesma resposta pode apresentar simultaneamente erros semânticos, pragmáticos, contextuais e factuais.</p>
+<p>Por exemplo, um sistema pode interpretar incorretamente a intenção de uma pessoa, recuperar documentos inadequados e, posteriormente, produzir uma resposta sem fundamentação.</p>
+<p>Classificar essa interação em uma única categoria eliminaria informações relevantes para o diagnóstico.</p>
+<p>Por isso, sistemas de anotação multirrótulo (multi-label annotation) podem ser mais adequados para determinadas arquiteturas.</p>
+<p>Essa abordagem permite registrar um erro principal, erros secundários, possíveis causas, componentes envolvidos e consequências observadas.</p>
+<p>Também possibilita investigar relações entre diferentes categorias e identificar padrões de propagação de falhas.</p>
+<p>Um erro pragmático, por exemplo, pode desencadear uma falha de recuperação que, posteriormente, compromete a fundamentação factual da resposta.</p>
+<p>Compreender essas relações é tão importante quanto identificar os erros individualmente.</p>
+<hr/>
+<h2 id="section-7">7. Defina níveis de severidade</h2>
+<p>Nem todo erro tem o mesmo impacto. A frequência de uma falha também não determina, isoladamente, sua prioridade.</p>
+<p>Uma classificação de severidade pode considerar cinco níveis:</p>
+<ul>
+<li>S0: desvio informativo ou estilístico, sem prejuízo funcional.</li>
+<li>S1: impacto baixo na clareza ou apresentação da informação.</li>
+<li>S2: comprometimento parcial da compreensão ou execução da tarefa.</li>
+<li>S3: comprometimento significativo da tarefa ou indução a decisões incorretas.</li>
+<li>S4: risco crítico à segurança, privacidade, saúde ou integridade.</li>
+</ul>
+<p>Esses níveis precisam ser adaptados ao domínio de aplicação.</p>
+<p>Uma informação factual incorreta em uma recomendação de entretenimento não apresenta as mesmas consequências de uma informação incorreta em um sistema jurídico, financeiro ou médico.</p>
+<p>A priorização deve considerar severidade, frequência, abrangência, possibilidade de recuperação e consequências para as pessoas que interagem com o sistema.</p>
+<hr/>
+<h2 id="section-8">8. Valide a consistência das anotações</h2>
+<p>Uma taxonomia não é confiável simplesmente porque suas categorias estão bem documentadas.</p>
+<p>É necessário verificar se diferentes pessoas avaliadoras conseguem interpretar os mesmos critérios e classificar comportamentos semelhantes de maneira consistente.</p>
+<p>Esse processo pode envolver rodadas independentes de anotação, sessões de calibração, análise de divergências e revisão das definições operacionais.</p>
+<p>Métodos estatísticos, como Cohen's kappa e Krippendorff's alpha, podem contribuir para mensurar a concordância entre avaliadores, dependendo da quantidade de participantes e da estrutura das anotações.</p>
+<p>Quando uma categoria apresenta baixa concordância, é necessário investigar se existe ambiguidade em sua definição, sobreposição com outras categorias ou insuficiência de exemplos.</p>
+<p>A divergência entre avaliadores também é um dado relevante para o aprimoramento da própria taxonomia.</p>
+<hr/>
+<h2 id="section-9">9. Transforme a classificação em indicadores de desempenho</h2>
+<p>Uma vez estruturada e validada, a taxonomia permite transformar avaliações qualitativas em indicadores quantitativos.</p>
+<p>Entre as métricas que podem ser acompanhadas estão:</p>
+<ul>
+<li>Taxa de erro por categoria.</li>
+<li>Incidência de erros críticos.</li>
+<li>Taxa de recorrência.</li>
+<li>Taxa de regressão.</li>
+<li>Taxa de correção.</li>
+<li>Distribuição de severidade.</li>
+<li>Concordância entre avaliadores.</li>
+<li>Cobertura taxonômica.</li>
+<li>Distribuição de falhas por componente da arquitetura.</li>
+</ul>
+<p>Esses indicadores permitem comparar versões de modelos, avaliar alterações de prompts, identificar problemas em bases de conhecimento e mensurar os resultados de intervenções.</p>
+<p>Entretanto, comparações exigem critérios consistentes de avaliação, conjuntos de testes comparáveis e denominadores claramente definidos.</p>
+<p>Não basta afirmar que determinada categoria apresentou uma redução de 30% sem compreender as condições nas quais essa redução foi mensurada.</p>
+<hr/>
+<h2 id="section-10">10. Relacione os erros a estratégias de mitigação</h2>
+<p>Uma taxonomia não deve funcionar apenas como um inventário de falhas. Ela precisa contribuir diretamente para o desenvolvimento e a evolução do sistema.</p>
+<p>Erros de interpretação pragmática podem exigir exemplos contrastivos, refinamento da classificação de intenções e estratégias de desambiguação.</p>
+<p>Erros de recuperação podem demandar intervenções em chunking, embeddings, metadados, mecanismos de busca e reranking.</p>
+<p>Erros contextuais podem indicar a necessidade de revisar estratégias de context engineering, gerenciamento de memória e resolução de referências.</p>
+<p>Erros terminológicos podem demandar glossários, ontologias e mecanismos de governança de conteúdo.</p>
+<p>Erros instrucionais podem exigir revisão da hierarquia de instruções, validação de outputs e implementação de guardrails.</p>
+<p>Cada intervenção deve ser tratada como uma hipótese a ser testada, e não como uma solução automaticamente associada à categoria identificada.</p>
+<p>O objetivo é estabelecer um ciclo contínuo de coleta, anotação, classificação, diagnóstico, mitigação e reavaliação.</p>
+<hr/>
+<h2 id="section-11">O papel da linguística computacional no desenvolvimento de taxonomias</h2>
+<p>A linguística computacional oferece uma fundamentação especialmente relevante para a classificação de erros em sistemas de inteligência artificial.</p>
+<p>Conceitos como polissemia, dêixis, correferência, implicatura, pressuposição, ambiguidade lexical, coerência discursiva e atos de fala permitem identificar fenômenos que poderiam ser classificados genericamente como problemas de geração.</p>
+<p>Uma IA pode produzir uma resposta gramaticalmente correta, semanticamente coerente e factualmente precisa, mas completamente inadequada à intenção comunicativa de quem iniciou a interação.</p>
+<p>Nesse caso, não estamos necessariamente diante de um problema factual ou de geração textual. Podemos estar diante de uma falha pragmática.</p>
+<p>É nessa intersecção entre linguística computacional, AI Content Design, engenharia de IA e avaliação de modelos que conseguimos transformar fenômenos linguísticos complexos em critérios estruturados, mensuráveis e operacionalizáveis.</p>
+<hr/>
+<h2 id="section-12">Taxonomia também é governança de IA</h2>
+<p>Uma taxonomia de erros não deve ser um documento estático, desenvolvido exclusivamente durante a implementação de um sistema.</p>
+<p>Ela precisa acompanhar a evolução dos modelos, das arquiteturas, das funcionalidades, das bases de conhecimento e dos comportamentos das pessoas que interagem com a tecnologia.</p>
+<p>Isso implica estabelecer processos de governança, versionamento, manutenção, criação e descontinuação de categorias, além de integrar a taxonomia aos datasets de avaliação, testes de regressão, bibliotecas de prompts e critérios de qualidade.</p>
+<p>Mais do que classificar erros, estamos construindo uma infraestrutura de conhecimento sobre o comportamento do sistema.</p>
+<p>Quando conseguimos identificar como uma inteligência artificial falha, compreender as relações entre diferentes falhas e transformar essas informações em intervenções verificáveis, deixamos de operar exclusivamente de maneira reativa.</p>
+<p>Passamos a desenvolver sistemas com maior previsibilidade, rastreabilidade e capacidade de evolução.</p>
+<p><strong>A maturidade de uma operação de inteligência artificial não está apenas em sua capacidade de produzir respostas corretas, mas também em sua capacidade de identificar, compreender, classificar e corrigir os próprios erros.</strong></p>
+<p>Afinal, antes de desenvolvermos sistemas de inteligência artificial mais precisos, precisamos desenvolver uma linguagem suficientemente precisa para descrever como eles falham.</p>
+</article></main><footer><a href="/library/">Índice de publicações</a><span>vanilla. AI CONTENT DESIGN</span></footer></body></html>
