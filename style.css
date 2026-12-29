@@ -34,3 +34,41 @@ header nav{gap:18px;flex-wrap:wrap;justify-content:flex-end}
 .answer-example p{margin:0;white-space:pre-wrap}
 @media(max-width:800px){header nav{justify-content:flex-start;gap:14px}}
 @media(max-width:480px){.answer-filters{padding:16px;gap:12px}.answer-filters>div,.answer-filters button{flex:1 1 100%}}
+
+/* V11: original Vanilla lab workspace. */
+.lab-intro{padding:6px 0 22px;max-width:850px}
+.lab-disclosure{font-size:14px;color:#51473e;border-left:3px solid var(--tile);padding-left:14px}
+.lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.lab-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:26px;background:#fcfaf5;border:1px solid var(--line);border-top:3px solid var(--tile)}
+.lab-card h2{font-size:clamp(22px,2.8vw,28px);line-height:1.2;margin:9px 0 4px}
+.lab-card p{font-size:15px;margin:8px 0 24px;line-height:1.65}
+.lab-card:hover{background:var(--cream);text-decoration:none}
+.lab-card:hover h2{text-decoration:underline;text-underline-offset:3px}
+.lab-area{font:12px 'IBM Plex Mono',monospace;color:#6d4836;line-height:1.5}
+.lab-detail-title{margin:25px 0 28px}
+.lab-detail-title h1{font-size:clamp(34px,5.5vw,60px);max-width:950px;margin:10px 0 15px}
+.lab-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.lab-panel{min-width:0;border:1px solid var(--line);padding:24px;background:#fcfaf5}
+.lab-panel h2{font-size:24px;margin:0 0 20px}
+.lab-field{margin:0 0 16px}
+.lab-field label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
+.lab-field textarea,.lab-field select{width:100%;min-width:0;display:block;font:14px/1.6 Inter,Arial,sans-serif;color:var(--ink);background:var(--paper);border:1px solid #9a8873;padding:11px;resize:vertical;border-radius:0}
+.lab-field textarea{min-height:70px}
+.lab-field textarea[name=json]{font-family:'IBM Plex Mono',monospace}
+.lab-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.lab-actions button,.lab-output-head button{font-size:13px;min-height:40px}
+.lab-run{background:var(--tile);border:1px solid var(--tile);color:white;font-weight:700}
+.lab-run:hover{background:#91482d}
+.lab-output-panel{border-top:3px solid var(--tile)}
+.lab-output-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lab-output-head h2{margin:0}
+.lab-output-head button:disabled{opacity:.5;cursor:default}
+.lab-status{font:12px/1.5 'IBM Plex Mono',monospace;color:#51473e;margin:15px 0 10px}
+.lab-output{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;margin:0;padding:20px;background:#f0eadd;border:1px solid var(--line);font:13px/1.7 'IBM Plex Mono',monospace;min-height:200px;max-height:680px;overflow:auto}
+.lab-method{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
+.lab-method h3{margin:0 0 8px;font-size:19px}
+.lab-method p{font-size:14px;line-height:1.65;margin:0}
+.lab-other{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 25px}
+.lab-other a{display:block;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+@media(max-width:850px){.lab-workspace{grid-template-columns:1fr}.lab-panel{padding:18px}}
+@media(max-width:580px){.lab-grid,.lab-other{grid-template-columns:1fr}.lab-card{padding:20px}.lab-output{padding:14px}}
