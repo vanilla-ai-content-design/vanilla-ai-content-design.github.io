@@ -93,3 +93,17 @@ header nav{gap:18px;flex-wrap:wrap;justify-content:flex-end}
 .arch-content-grid h2{font-size:25px;margin:0 0 18px}.arch-content-grid p{font-size:15px}.arch-decision{padding:0 0 14px;margin-bottom:14px;border-bottom:1px solid var(--line)}.arch-decision h3{font-size:18px;margin:0 0 5px}.arch-decision p{margin:0}.arch-content-grid>div>h2:not(:first-child){margin-top:25px}
 .arch-contract{border-top:3px solid var(--tile)}.arch-contract .lab-output-head h2{margin:0;font-size:20px}.arch-contract .arch-hint{margin-top:15px}.arch-contract pre{min-height:150px}
 @media(max-width:850px){.arch-content-grid{grid-template-columns:1fr}.arch-board{margin:0}.arch-crosslink,.arch-scenario,.arch-inspector{padding:18px}}@media(max-width:480px){.arch-connection-grid{grid-template-columns:1fr}}
+
+/* V13: prompt catalogue and editable template builder. */
+.prompt-card h3{font-size:23px;margin:8px 0 0;line-height:1.25}
+.prompt-card:hover h3{text-decoration:underline;text-underline-offset:3px}
+.prompt-filters{max-width:none}
+.prompt-workspace{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.prompt-var-name{display:block;font:11px/1.5 'IBM Plex Mono',monospace;color:#6d4836;margin-top:2px}
+.prompt-modes{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 12px}
+.prompt-modes button{font-size:13px;border-color:var(--line);padding:8px 11px;min-height:38px}
+.prompt-modes button[aria-pressed=true]{background:var(--cream);border:1px solid var(--tile);font-weight:700}
+.prompt-workspace .lab-output{min-height:320px;max-height:780px}
+.prompt-workspace .lab-run:disabled{opacity:.5;cursor:default}
+.prompt-output-guide{margin-top:32px}.prompt-output-guide .lab-output{min-height:90px}
+@media(max-width:850px){.prompt-workspace{grid-template-columns:1fr}}
