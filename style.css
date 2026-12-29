@@ -15,3 +15,22 @@ header nav a[aria-current="page"]{text-decoration:underline;text-underline-offse
 
 /* V9: company navigation, long-form case studies and readable evidence artifacts. */
 .company-section{margin:52px 0;padding-top:30px;border-top:1px solid var(--line)}.company-title{font-size:clamp(32px,4.3vw,46px);margin:0 0 22px;letter-spacing:-.04em}.case-group-title{font-size:24px;margin:0 0 16px}.company-section .case-group{margin:24px 0 36px}.portfolio-overview .actions{margin:18px 0 0}.case-detail{max-width:900px}.case-detail p{max-width:78ch}.case-detail .case-flow{list-style:none;display:flex;flex-direction:column;gap:8px;padding:0;margin:22px 0 36px;max-width:620px}.case-flow li{display:flex;align-items:center;gap:14px;padding:13px 16px!important;background:var(--cream);border-left:3px solid var(--tile);font-size:15px!important;line-height:1.5!important}.flow-num{font:600 13px 'IBM Plex Mono',monospace;min-width:25px;color:var(--ink)}.artifact-wrap{max-width:100%;overflow-x:auto;border:1px solid var(--line);margin:24px 0 32px}.case-detail .artifact-table{display:table;width:100%;border-collapse:collapse;overflow:visible;margin:0;font-size:15px;line-height:1.55}.case-detail .artifact-table th,.case-detail .artifact-table td{padding:13px 15px;text-align:left;vertical-align:top;border:0;border-bottom:1px solid var(--line)}.case-detail .artifact-table thead th{background:var(--cream);font-weight:700}.case-detail .artifact-table tbody th{width:31%;font-weight:650}.case-detail .artifact-table tr:last-child th,.case-detail .artifact-table tr:last-child td{border-bottom:0}.example-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}.example-pair>div{padding:17px 20px;border:1px solid var(--line);background:#fcfaf5}.example-pair .example-better{border-top:3px solid var(--tile);background:var(--cream)}.example-pair p{margin:10px 0;font-weight:600;font-size:16px!important;line-height:1.5!important}.example-label{font-size:12px;font-weight:700;letter-spacing:.035em;text-transform:uppercase}.source-panel{margin:32px 0;padding:20px;background:var(--cream);border-left:3px solid var(--tile)}.source-panel h2{margin:0 0 20px;font-size:24px}.source-panel .cta{display:inline-block;font-size:15px}.case-detail li{max-width:78ch}@media(max-width:640px){.company-section{margin:36px 0;padding-top:22px}.example-pair{grid-template-columns:1fr}.case-detail .artifact-table th,.case-detail .artifact-table td{padding:10px;font-size:14px;overflow-wrap:anywhere}.source-panel{padding:16px}}
+
+/* V10: bilingual interview questions. */
+header nav{gap:18px;flex-wrap:wrap;justify-content:flex-end}
+.answer-note{font-size:14px;color:#51473e}
+.answer-filters{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;background:var(--cream);padding:20px;margin:28px 0 12px;border-left:3px solid var(--tile)}
+.answer-filters>div{flex:1 1 200px;min-width:0}
+.answer-filters .answer-search{flex-basis:250px}
+.answer-filters label{display:block;font-weight:600;font-size:14px;margin-bottom:5px}
+.answer-filters input,.answer-filters select{display:block;width:100%;min-width:0;font:inherit;font-size:14px;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:10px;min-height:45px;border-radius:0}
+.answer-filters button{font-size:14px;min-height:45px}
+.answer-filters button:disabled{opacity:.55;cursor:default;background:transparent}
+.answer-card h3{overflow-wrap:anywhere}
+.answer-detail{max-width:900px}
+.answer-detail h1{font-size:clamp(32px,4.5vw,54px)}
+.answer-example{margin-top:32px;padding:20px 24px}
+.answer-example h2{font-size:23px;margin:0 0 10px}
+.answer-example p{margin:0;white-space:pre-wrap}
+@media(max-width:800px){header nav{justify-content:flex-start;gap:14px}}
+@media(max-width:480px){.answer-filters{padding:16px;gap:12px}.answer-filters>div,.answer-filters button{flex:1 1 100%}}
