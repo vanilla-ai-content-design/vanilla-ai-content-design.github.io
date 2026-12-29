@@ -72,3 +72,24 @@ header nav{gap:18px;flex-wrap:wrap;justify-content:flex-end}
 .lab-other a{display:block;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
 @media(max-width:850px){.lab-workspace{grid-template-columns:1fr}.lab-panel{padding:18px}}
 @media(max-width:580px){.lab-grid,.lab-other{grid-template-columns:1fr}.lab-card{padding:20px}.lab-output{padding:14px}}
+
+/* V12: reference architecture diagrams with accessible component explorer. */
+.arch-crosslink{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:24px;background:var(--cream);border-left:3px solid var(--tile);margin:0 0 34px}
+.arch-crosslink h2,.arch-scenario h2{margin:0 0 8px;font-size:24px}.arch-crosslink p,.arch-scenario p{margin:0;font-size:15px}.arch-crosslink>div{flex:1 1 420px;min-width:0}
+.arch-scenario{padding:24px;background:var(--cream);border-left:3px solid var(--tile);margin:24px 0 36px}.arch-scenario .cta{display:inline-block;margin-top:10px}
+.arch-diagram h2{margin-bottom:9px}.arch-hint{font-size:14px;color:#51473e;margin:0 0 16px}
+.arch-scroll{overflow-x:auto;max-width:100%;border:1px solid var(--line);background:#fcfaf5;margin:20px 0 0}
+.arch-board{position:relative;margin:0 auto;min-width:840px}
+.arch-board canvas{position:absolute;inset:0;pointer-events:none}
+.arch-node{position:absolute;display:flex;align-items:center;justify-content:center;padding:8px 12px;background:var(--paper);border:1px solid #9a8873;border-radius:4px;font:600 13px/1.3 Inter,Arial,sans-serif;color:var(--ink);text-align:center;overflow-wrap:anywhere}
+.arch-node:hover,.arch-node[aria-pressed=true]{background:var(--cream);border:2px solid var(--tile)}
+.arch-node[aria-pressed=true]{box-shadow:0 0 0 3px #b55c3922}
+.arch-inspector{border:1px solid var(--line);border-top:0;background:var(--cream);padding:20px 24px}.arch-inspector h3{margin:0 0 8px}.arch-inspector p{margin:0 0 12px;font-size:15px}
+.arch-connection-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;border-top:1px solid var(--line);padding-top:14px;font-size:14px}
+.arch-connection-grid ul{list-style:none;padding:0;margin:0}.arch-connection-grid li{padding:6px 0}.arch-connection-grid li span{display:block;font-size:13px;color:#51473e}
+.arch-link-btn{padding:0;border:0;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-align:left}
+.arch-edge-details{border-bottom:1px solid var(--line);padding:18px 0}.arch-edge-details summary{cursor:pointer;font-weight:600}.arch-edge-list{padding-left:24px}.arch-edge-list li{padding:7px 0;font-size:14px}.arch-edge-list span{display:block;color:#51473e}
+.arch-content-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start;margin-top:40px}
+.arch-content-grid h2{font-size:25px;margin:0 0 18px}.arch-content-grid p{font-size:15px}.arch-decision{padding:0 0 14px;margin-bottom:14px;border-bottom:1px solid var(--line)}.arch-decision h3{font-size:18px;margin:0 0 5px}.arch-decision p{margin:0}.arch-content-grid>div>h2:not(:first-child){margin-top:25px}
+.arch-contract{border-top:3px solid var(--tile)}.arch-contract .lab-output-head h2{margin:0;font-size:20px}.arch-contract .arch-hint{margin-top:15px}.arch-contract pre{min-height:150px}
+@media(max-width:850px){.arch-content-grid{grid-template-columns:1fr}.arch-board{margin:0}.arch-crosslink,.arch-scenario,.arch-inspector{padding:18px}}@media(max-width:480px){.arch-connection-grid{grid-template-columns:1fr}}
