@@ -1,0 +1,6 @@
+asset_id,asset_type,channel,canonical_source_id,source_version,asset_status,owner,locales,review_date,approval_reference,rollback_reference
+POL-041,Eligibility policy,Canonical source,POL-041,3,approved illustrative policy,Product policy owner,EN / PT,,,
+UX-108,Eligibility empty state,Product UI,POL-041,3,draft,Product content owner,EN / PT,,,
+HC-027,Eligibility help article,Help center,POL-041,3,draft,Knowledge owner,EN / PT,,,
+CRM-016,Eligibility notification,Lifecycle CRM,POL-041,2,stale example,Lifecycle owner,EN / PT,,,
+BOT-019,Eligibility answer snippet,AI knowledge base,POL-041,3,draft,AI knowledge owner,EN / PT,,,

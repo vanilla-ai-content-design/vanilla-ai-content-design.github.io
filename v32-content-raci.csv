@@ -1,0 +1,8 @@
+activity,Content lead,Channel owner,Product / SME,Legal / risk,Localization,Platform ops
+Canonical content and terminology,A,C,R,C,C,I
+Channel adaptation and editorial approval,R,A,C,C,C,I
+Product fact and claim validation,C,I,A/R,C,I,I
+Restricted claim or policy sign-off,C,I,R,A,I,I
+Translation and regional fit,C,C,C,C,A/R,I
+Publishing and rollback,C,A,I,I,C,R
+Monitoring and review cadence,A,R,C,C,C,R
