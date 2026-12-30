@@ -1,0 +1,110 @@
+{
+  "note": "Synthetic local simulator inputs; auth and approval are illustrative flags, not actual credentials.",
+  "scenarios": [
+    {
+      "id": "success",
+      "name": {
+        "en": "Standard approved source change",
+        "pt": "Mudança padrão de fonte aprovada"
+      },
+      "eventId": "DEMO-101",
+      "source": "POL-041",
+      "version": 4,
+      "risk": "standard",
+      "auth": true,
+      "approval": false,
+      "response": "ok",
+      "expected": "created"
+    },
+    {
+      "id": "approval",
+      "name": {
+        "en": "Restricted change awaiting review",
+        "pt": "Mudança restrita aguardando revisão"
+      },
+      "eventId": "DEMO-102",
+      "source": "POL-041",
+      "version": 5,
+      "risk": "restricted",
+      "auth": true,
+      "approval": false,
+      "response": "ok",
+      "expected": "pending"
+    },
+    {
+      "id": "retry",
+      "name": {
+        "en": "Rate limit then recovery",
+        "pt": "Limite de requisições e recuperação"
+      },
+      "eventId": "DEMO-103",
+      "source": "POL-041",
+      "version": 6,
+      "risk": "standard",
+      "auth": true,
+      "approval": false,
+      "response": "retry",
+      "expected": "created"
+    },
+    {
+      "id": "timeout",
+      "name": {
+        "en": "Write outcome unknown",
+        "pt": "Resultado de escrita desconhecido"
+      },
+      "eventId": "DEMO-104",
+      "source": "POL-041",
+      "version": 7,
+      "risk": "standard",
+      "auth": true,
+      "approval": false,
+      "response": "timeout",
+      "expected": "uncertain"
+    },
+    {
+      "id": "permanent",
+      "name": {
+        "en": "Permanent integration error",
+        "pt": "Erro permanente de integração"
+      },
+      "eventId": "DEMO-105",
+      "source": "POL-041",
+      "version": 8,
+      "risk": "standard",
+      "auth": true,
+      "approval": false,
+      "response": "invalid",
+      "expected": "failed"
+    },
+    {
+      "id": "exhaust",
+      "name": {
+        "en": "Retry budget exhausted",
+        "pt": "Limite de tentativas esgotado"
+      },
+      "eventId": "DEMO-106",
+      "source": "POL-041",
+      "version": 9,
+      "risk": "standard",
+      "auth": true,
+      "approval": false,
+      "response": "exhaust",
+      "expected": "exhausted"
+    },
+    {
+      "id": "unauthorized",
+      "name": {
+        "en": "Untrusted webhook source",
+        "pt": "Origem de webhook não confiável"
+      },
+      "eventId": "DEMO-107",
+      "source": "POL-041",
+      "version": 10,
+      "risk": "standard",
+      "auth": false,
+      "approval": false,
+      "response": "ok",
+      "expected": "untrusted"
+    }
+  ]
+}

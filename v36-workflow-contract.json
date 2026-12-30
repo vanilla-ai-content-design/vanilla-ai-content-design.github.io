@@ -1,0 +1,88 @@
+{
+  "name": "Content policy change → review task",
+  "version": "1.0.0",
+  "scope": "Platform-neutral fictional specimen; not importable in n8n/Make",
+  "event": {
+    "type": "content.policy.changed",
+    "required": [
+      "eventId",
+      "source",
+      "version",
+      "risk"
+    ],
+    "demoEventIdPattern": "^[A-Z0-9-]{1,40}$",
+    "sourcePattern": "^POL-[0-9]{3}$",
+    "versionRange": [
+      1,
+      999
+    ],
+    "risk": [
+      "standard",
+      "restricted"
+    ]
+  },
+  "stages": [
+    {
+      "id": "trigger",
+      "label": "Webhook / trigger",
+      "description": "Receive an event envelope; verify trusted origin in production."
+    },
+    {
+      "id": "contract",
+      "label": "Validate contract",
+      "description": "Check required fields, supported event type, data types and source version."
+    },
+    {
+      "id": "dedupe",
+      "label": "Idempotency check",
+      "description": "Find prior terminal/uncertain events by an immutable event ID and compare payload fingerprint."
+    },
+    {
+      "id": "route",
+      "label": "Classify and route",
+      "description": "Map declared risk to rule-based workflow. In production AI may draft a classification but may not grant approval."
+    },
+    {
+      "id": "approval",
+      "label": "Human approval gate",
+      "description": "Require an accountable approved review for a restricted change; hold otherwise."
+    },
+    {
+      "id": "integration",
+      "label": "Create review task",
+      "description": "Submit only to an authorized task destination; retry only when failure is known not to have committed."
+    },
+    {
+      "id": "evidence",
+      "label": "Record outcome and trace",
+      "description": "Record verified outcome, sanitized metadata, error status and next owner."
+    }
+  ],
+  "downstream": {
+    "operation": "create_review_task",
+    "idempotencyKey": "eventId",
+    "input": [
+      "eventId",
+      "source",
+      "version",
+      "risk"
+    ],
+    "response": [
+      "verifiedTaskId",
+      "status"
+    ]
+  },
+  "retry": {
+    "maxAttempts": 3,
+    "conditions": "known no commit or independently enforced idempotency",
+    "unknownOutcome": "hold and reconcile"
+  },
+  "approval": "restricted route requires authenticated, payload-bound human sign-off in production",
+  "productionControls": [
+    "trusted-origin verification",
+    "durable atomic event ledger",
+    "least-privilege credentials",
+    "sanitized telemetry",
+    "separate publication approval"
+  ]
+}
