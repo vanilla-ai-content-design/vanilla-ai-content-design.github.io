@@ -482,3 +482,55 @@ footer{flex-wrap:wrap}
 @media(max-width:800px){.ax-cross{flex-direction:column;align-items:flex-start}.ax-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ax-roles{grid-template-columns:1fr}}
 @media(max-width:640px){.ax-cards,.ax-comparison{grid-template-columns:minmax(0,1fr)}.ax-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.ax-finding dl{grid-template-columns:minmax(0,1fr);gap:4px}.ax-finding dd{margin-bottom:10px}.ax-cross,.ax-card{padding:16px}.ax-source-list{padding-left:18px}.ax-page button,.ax-page .cta{white-space:normal}}
 @media(max-width:360px){.ax-steps,.ax-metrics{grid-template-columns:minmax(0,1fr)}}
+
+/* V41 — welcome invitation and modal, spotlight-guided onboarding. */
+.page-actions .page-tour{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;
+  padding:8px 12px;border:1px solid var(--line);border-radius:3px;background:var(--paper);
+  color:var(--ink);font:600 14px/1.4 Inter,Arial,sans-serif;white-space:nowrap
+}
+.page-actions .page-tour:hover{background:var(--cream);border-color:var(--tile)}
+.page-tour>span:first-child{display:inline-grid;place-items:center;width:18px;height:18px;border:1.5px solid currentColor;border-radius:50%;font-size:12px;color:#91482d}
+.vt-welcome{
+  position:fixed;z-index:60;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));
+  width:min(360px,calc(100% - 36px));padding:20px;background:var(--paper);color:var(--ink);
+  border:1px solid var(--line);border-top:4px solid var(--tile);box-shadow:0 12px 38px #271c1640;border-radius:5px
+}
+.vt-welcome[hidden],.vt-spotlight[hidden],.vt-dialog:not([open]){display:none!important}
+.vt-welcome h2,.vt-panel h2{margin:0 0 10px;font-size:clamp(22px,5.4vw,28px);letter-spacing:-.025em;line-height:1.15;overflow-wrap:break-word}
+.vt-welcome p,.vt-panel p{margin:0 0 14px;font-size:14px;line-height:1.55;overflow-wrap:break-word}
+.vt-welcome-actions,.vt-button-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end}
+.vt-primary,.vt-secondary,.vt-open-link{
+  min-height:44px;padding:8px 12px;border-radius:3px;font:600 14px/1.3 Inter,Arial,sans-serif;
+  white-space:normal;overflow-wrap:break-word
+}
+.vt-primary{background:#934b30;color:#fff;border:1px solid #934b30}
+.vt-primary:hover{background:#73351f;color:#fff}
+.vt-secondary{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.vt-secondary:hover{background:var(--cream)}
+.vt-secondary:disabled{opacity:.5;cursor:default}
+.vt-dialog{position:fixed;inset:0;margin:0;max-width:none;max-height:none;width:100%;height:100%;padding:0;border:0;background:transparent;overflow:hidden;color:var(--ink);z-index:100}
+.vt-dialog::backdrop{background:transparent}
+.vt-spotlight{position:absolute;border:3px solid #b55c39;border-radius:6px;pointer-events:none;box-shadow:0 0 0 200vmax #1d1815a6}
+.vt-dialog:has(.vt-spotlight[hidden]){background:#1d1815a6}
+.vt-panel{
+  position:absolute;width:min(390px,calc(100% - 32px));max-height:calc(100% - 32px);
+  overflow:auto;overscroll-behavior:contain;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--tile);
+  border-radius:5px;box-shadow:0 14px 48px #18110d66;padding:18px;
+}
+.vt-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.vt-top #vt-count{margin:0;font-size:13px;font-weight:700;color:#75412b}
+.vt-top #vt-skip{padding:6px 10px;font-size:12px}
+#vt-progress{display:block;width:100%;height:6px;accent-color:var(--tile);margin:0 0 16px}
+.vt-open-link{display:block;color:#75412b;border:0;background:transparent;text-decoration:underline;text-underline-offset:3px;padding:4px 0;margin:-2px 0 14px;text-align:left}
+.vt-open-link:hover{background:transparent;color:var(--ink)}
+.vt-button-row{justify-content:space-between}
+.vt-panel #vt-title:focus{outline:none}
+.vt-tour-active{overscroll-behavior:none}
+@media(max-width:640px){
+  .page-actions .page-tour{min-height:44px;font-size:13px;padding:7px 9px}
+  .vt-welcome{right:12px;left:12px;bottom:max(12px,env(safe-area-inset-bottom));width:auto;padding:16px}
+  .vt-panel{width:auto;max-height:calc(100% - 24px);padding:15px}
+  .vt-button-row>button{flex:1 1 0}
+}
+@media(prefers-reduced-motion:reduce){.vt-dialog,.vt-panel,.vt-welcome,.vt-spotlight{scroll-behavior:auto;transition:none;animation:none}}
