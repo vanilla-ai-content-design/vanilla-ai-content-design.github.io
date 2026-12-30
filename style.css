@@ -423,3 +423,30 @@ input,select,textarea,button{max-width:100%}
   .mobile-stack code{white-space:normal;overflow-wrap:anywhere}
   .mobile-stack pre{white-space:pre;overflow-x:auto}
 }
+
+/* V39: visible return and share actions, including after scrolling on a phone. */
+.page-actions{
+  position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:flex-end;
+  flex-wrap:wrap;gap:8px;max-width:100%;min-width:0;margin:0 0 16px;
+  padding:7px 0 9px;background:var(--paper);border-bottom:1px solid var(--line);
+}
+.page-actions .page-return,.page-actions .page-share{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;padding:8px 12px;font:600 14px/1.4 Inter,Arial,sans-serif;
+  color:var(--ink);border:1px solid var(--line);background:var(--paper);
+  text-decoration:none;white-space:normal;border-radius:3px
+}
+.page-actions .page-return{margin-right:auto}
+.page-actions .page-return:hover,.page-actions .page-share:hover{background:var(--cream);border-color:var(--tile)}
+.page-actions .page-share svg,.page-actions .page-return svg{flex:none;color:var(--tile)}
+.page-actions [hidden]{display:none!important}
+.page-share-feedback{flex-basis:100%;max-width:100%;margin:0;padding:6px 0;font-size:14px;text-align:right}
+.page-share-fallback{flex-basis:100%;min-width:0;padding:12px;background:var(--cream);border:1px solid var(--line)}
+.page-share-fallback label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.page-share-fallback textarea{display:block;width:100%;min-width:0;resize:vertical;padding:10px;border:1px solid var(--line);background:var(--paper);font:15px/1.5 Inter,Arial,sans-serif;color:var(--ink)}
+.portfolio-copyright{display:block;flex-basis:100%;width:100%;font-size:12px;line-height:1.5;padding-top:8px}
+footer{flex-wrap:wrap}
+@media(max-width:640px){
+  .page-actions{margin-bottom:14px;padding-top:6px;padding-bottom:8px}
+  .page-actions .page-return,.page-actions .page-share{font-size:14px;min-height:44px}
+}
