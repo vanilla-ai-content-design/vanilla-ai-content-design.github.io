@@ -1,0 +1,6 @@
+metric,definition,collection,proposed_gate,owner,baseline,day_30,day_60
+Access readiness,Eligible learners with approved access / eligible learners,IT audit before launch,100% before assignment,IT service owner,,,
+Assessment mastery,Learners passing all critical criteria / assessed learners,Scenario rubric at end of training,90% design target,L&D,,,
+Transfer to work,Observed eligible tasks meeting rubric / observed eligible tasks,Matched baseline and follow-up observations,Improve vs baseline without loss of quality,Team managers,,,
+Quality and risk,Verified material errors / reviewed outputs; critical incidents separately,Stratified quality audit and security triage,No unresolved critical incidents before scaling,Quality and security owners,,,
+Cycle time,Median minutes per comparable completed task including review,Matched task samples,Explore efficiency only if quality is maintained,Operations process owner,,,
