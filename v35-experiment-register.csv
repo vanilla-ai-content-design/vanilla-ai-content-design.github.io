@@ -1,0 +1,5 @@
+experiment_id,description,randomization_unit,primary_outcome,observation_window,minimum_worthwhile_absolute_lift_pp,control_assigned,control_verified_resolutions,candidate_assigned,candidate_verified_resolutions,control_critical_affected,candidate_critical_affected,guardrail_status,decision,evidence_reference
+DEMO-01,Clear improvement,participant,verified eligible resolution,predefined fixed window,3,1000,420,1000,510,0,0,verified illustrative,eligible for review,synthetic example
+DEMO-02,Uncertain small improvement,participant,verified eligible resolution,predefined fixed window,3,1000,420,1000,445,0,0,verified illustrative,insufficient effect evidence,synthetic example
+DEMO-03,Critical incident,participant,verified eligible resolution,predefined fixed window,3,1000,420,1000,510,0,1,failed illustrative,pause,synthetic example
+DEMO-04,Candidate worse,participant,verified eligible resolution,predefined fixed window,3,1000,420,1000,340,0,0,verified illustrative,adverse evidence,synthetic example
