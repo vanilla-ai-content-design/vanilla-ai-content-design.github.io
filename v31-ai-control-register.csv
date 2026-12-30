@@ -1,0 +1,7 @@
+control_id,control_domain,required_evidence,proposed_evidence_owner,status,evidence_reference,version,reviewer,review_date,remediation_owner
+C01,Data and access,Classification; source permissions; access and disclosure tests,Security and privacy,not assessed,,,,,
+C02,Knowledge quality,Versioned source inventory; freshness; citation and abstention tests,Knowledge and content operations,not assessed,,,,,
+C03,Model and behavior,Versioned model and prompts; representative evaluation; regression results,AI engineering and evaluation,not assessed,,,,,
+C04,Action safety,Typed contracts; authorization; approval; rollback tests,Engineering and process owner,not assessed,,,,,
+C05,Human oversight,Limitations; meaningful review; escalation and recourse,Product and specialist reviewers,not assessed,,,,,
+C06,Monitoring and change,Metrics; thresholds; change history; rollback and incident owners,Service owner and governance board,not assessed,,,,,

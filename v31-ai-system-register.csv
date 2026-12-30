@@ -1,0 +1,6 @@
+use_case_id,system,intended_use,accountable_owner,data_classification,decision_impact,exposure,action_authority,provisional_internal_tier,approval_status,model_version,evidence_reference,approver,review_date
+knowledge,Internal knowledge assistant,Read approved policies and cite sources,Knowledge operations owner,internal,support,staff,read,standard,not assessed,,,,
+editorial,Editorial review copilot,Suggest edits for human approval,Content operations owner,internal,support,staff,draft,standard,not assessed,,,,
+support,Customer-facing support assistant,Answer authenticated customer questions,Customer operations owner,restricted,support,external,read,enhanced,not assessed,,,,
+workflow,Service workflow agent,Bounded reversible service updates,Workflow product owner,restricted,support,staff,write,enhanced,not assessed,,,,
+consequential,Consequential decision proposal,Proposed system affecting individual outcomes,Executive sponsor and independent review,restricted,consequential,staff,draft,specialist,not approved,,,,
