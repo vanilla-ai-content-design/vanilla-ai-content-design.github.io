@@ -1,0 +1,6 @@
+insight_id,theme,synthetic_evidence_ids,interpretation_hypothesis,counterevidence_or_limitation,next_test,decision_owner,status
+I01,Findability,E01 / E05,Vocabulary mismatch and unclear labels may impede retrieval,E06 shows clear guidance can work; fictional excerpts only,Test task-oriented labels and approved synonyms,Content discovery lead,unvalidated hypothesis
+I02,Comprehension,E02 / E08,Eligibility and temporal rules may be unclear,Fictional excerpts only,Test explicit eligibility and timing language,Product content owner,unvalidated hypothesis
+I03,Trust,E03,Conflicting channel guidance may reduce confidence,One fictional excerpt; not prevalence,Audit source versions and compare comprehension,Knowledge owner,unvalidated hypothesis
+I04,Handoff,E04 / E07,Context loss and unclear state may cause repeat explanation,Both excerpts from same synthetic ID; not independent people,Test minimal context and explicit handoff state,Conversation owner,unvalidated hypothesis
+I05,Positive contrast,E06,Clear requirements and next steps may support successful completion,One fictional excerpt; not generalized,Preserve working pattern and test across varied tasks,Content discovery lead,unvalidated hypothesis
