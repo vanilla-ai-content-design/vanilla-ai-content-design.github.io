@@ -1,0 +1,539 @@
+{
+  "@context": {
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "v": "https://vanilla-ai-content-design.github.io/vocabulary/"
+  },
+  "@graph": [
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": [
+        {
+          "@value": "Fictional enterprise services",
+          "@language": "en"
+        },
+        {
+          "@value": "Serviços corporativos fictícios",
+          "@language": "pt-BR"
+        }
+      ]
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/service",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Enterprise service",
+          "@language": "en"
+        },
+        {
+          "@value": "Serviço corporativo",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "service",
+          "@language": "en"
+        },
+        {
+          "@value": "serviço",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "A managed service available to eligible employees.",
+          "@language": "en"
+        },
+        {
+          "@value": "Serviço gerenciado disponível a colaboradores elegíveis.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "category"
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/identity",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Identity and access",
+          "@language": "en"
+        },
+        {
+          "@value": "Identidade e acesso",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "iam",
+          "@language": "en"
+        },
+        {
+          "@value": "iam",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "Services that manage digital identity and authorized access.",
+          "@language": "en"
+        },
+        {
+          "@value": "Serviços que gerenciam identidade digital e acesso autorizado.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "category",
+      "skos:broader": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/service"
+        }
+      ]
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/facilities",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Facility access",
+          "@language": "en"
+        },
+        {
+          "@value": "Acesso às instalações",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "building access",
+          "@language": "en"
+        },
+        {
+          "@value": "acesso ao prédio",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "Physical access to approved workplaces.",
+          "@language": "en"
+        },
+        {
+          "@value": "Acesso físico a locais de trabalho aprovados.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "category",
+      "skos:broader": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/service"
+        }
+      ]
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/finance",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Expense services",
+          "@language": "en"
+        },
+        {
+          "@value": "Serviços de despesas",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "expenses",
+          "@language": "en"
+        },
+        {
+          "@value": "despesas",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "Services supporting authorized business expenses.",
+          "@language": "en"
+        },
+        {
+          "@value": "Serviços para despesas corporativas autorizadas.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "category",
+      "skos:broader": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/service"
+        }
+      ]
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/password",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Password reset",
+          "@language": "en"
+        },
+        {
+          "@value": "Redefinição de senha",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "reset password",
+          "@language": "en"
+        },
+        {
+          "@value": "forgot password",
+          "@language": "en"
+        },
+        {
+          "@value": "redefinir senha",
+          "@language": "pt-BR"
+        },
+        {
+          "@value": "esqueci a senha",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "Restore access to an existing account through an approved recovery flow.",
+          "@language": "en"
+        },
+        {
+          "@value": "Restabelecer acesso a uma conta existente por fluxo de recuperação aprovado.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "service",
+      "skos:broader": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/identity"
+        }
+      ],
+      "v:requires": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/approval"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/mfa"
+        }
+      ]
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/mfa",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Multi-factor authentication",
+          "@language": "en"
+        },
+        {
+          "@value": "Autenticação multifator",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "mfa",
+          "@language": "en"
+        },
+        {
+          "@value": "2fa",
+          "@language": "en"
+        },
+        {
+          "@value": "two-factor authentication",
+          "@language": "en"
+        },
+        {
+          "@value": "mfa",
+          "@language": "pt-BR"
+        },
+        {
+          "@value": "2fa",
+          "@language": "pt-BR"
+        },
+        {
+          "@value": "autenticação de dois fatores",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "An additional identity-verification mechanism.",
+          "@language": "en"
+        },
+        {
+          "@value": "Mecanismo adicional de verificação de identidade.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "service",
+      "skos:broader": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/identity"
+        }
+      ]
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/badge",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Physical access badge",
+          "@language": "en"
+        },
+        {
+          "@value": "Crachá de acesso físico",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "badge",
+          "@language": "en"
+        },
+        {
+          "@value": "access card",
+          "@language": "en"
+        },
+        {
+          "@value": "card",
+          "@language": "en"
+        },
+        {
+          "@value": "crachá",
+          "@language": "pt-BR"
+        },
+        {
+          "@value": "cartão de acesso",
+          "@language": "pt-BR"
+        },
+        {
+          "@value": "cartão",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "An authorized physical credential for approved facilities, not a payment card.",
+          "@language": "en"
+        },
+        {
+          "@value": "Credencial física autorizada para instalações aprovadas, não um cartão de pagamento.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "service",
+      "skos:broader": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/facilities"
+        }
+      ],
+      "v:requires": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/approval"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/incident"
+        }
+      ]
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/payment",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Corporate payment card",
+          "@language": "en"
+        },
+        {
+          "@value": "Cartão de pagamento corporativo",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "payment card",
+          "@language": "en"
+        },
+        {
+          "@value": "company card",
+          "@language": "en"
+        },
+        {
+          "@value": "card",
+          "@language": "en"
+        },
+        {
+          "@value": "cartão de pagamento",
+          "@language": "pt-BR"
+        },
+        {
+          "@value": "cartão corporativo",
+          "@language": "pt-BR"
+        },
+        {
+          "@value": "cartão",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "A company payment method for authorized business expenses, not a facility credential.",
+          "@language": "en"
+        },
+        {
+          "@value": "Meio de pagamento da empresa para despesas autorizadas, não uma credencial de instalações.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "service",
+      "skos:broader": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/finance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/incident"
+        }
+      ]
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/incident",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Lost credential report",
+          "@language": "en"
+        },
+        {
+          "@value": "Registro de credencial perdida",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "lost credential",
+          "@language": "en"
+        },
+        {
+          "@value": "report loss",
+          "@language": "en"
+        },
+        {
+          "@value": "credencial perdida",
+          "@language": "pt-BR"
+        },
+        {
+          "@value": "registrar perda",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "Report a lost credential to its responsible service owner.",
+          "@language": "en"
+        },
+        {
+          "@value": "Registre uma credencial perdida junto ao responsável pelo serviço.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "service",
+      "skos:broader": [
+        {
+          "@id": "https://vanilla-ai-content-design.github.io/vocabulary/service"
+        }
+      ]
+    },
+    {
+      "@id": "https://vanilla-ai-content-design.github.io/vocabulary/approval",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://vanilla-ai-content-design.github.io/vocabulary/scheme"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "Access authorization",
+          "@language": "en"
+        },
+        {
+          "@value": "Autorização de acesso",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:altLabel": [
+        {
+          "@value": "authorization",
+          "@language": "en"
+        },
+        {
+          "@value": "approval",
+          "@language": "en"
+        },
+        {
+          "@value": "autorização",
+          "@language": "pt-BR"
+        },
+        {
+          "@value": "aprovação",
+          "@language": "pt-BR"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "A control confirming permitted access under the applicable service policy.",
+          "@language": "en"
+        },
+        {
+          "@value": "Controle que confirma acesso permitido conforme política aplicável ao serviço.",
+          "@language": "pt-BR"
+        }
+      ],
+      "v:conceptType": "control"
+    }
+  ]
+}

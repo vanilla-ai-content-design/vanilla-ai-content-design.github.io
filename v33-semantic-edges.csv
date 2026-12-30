@@ -1,0 +1,14 @@
+source_id,relation,target_id
+identity,broader,service
+facilities,broader,service
+finance,broader,service
+password,broader,identity
+mfa,broader,identity
+badge,broader,facilities
+payment,broader,finance
+incident,broader,service
+password,requires,approval
+badge,requires,approval
+badge,related,incident
+payment,related,incident
+password,related,mfa
