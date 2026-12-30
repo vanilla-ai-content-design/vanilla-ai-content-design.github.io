@@ -450,3 +450,35 @@ footer{flex-wrap:wrap}
   .page-actions{margin-bottom:14px;padding-top:6px;padding-bottom:8px}
   .page-actions .page-return,.page-actions .page-share{font-size:14px;min-height:44px}
 }
+
+/* V40: responsive accessibility QA workbench; no fixed-width evidence panels. */
+.ax-cross{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px;background:var(--cream);border:1px solid var(--line);border-left:4px solid var(--tile);margin:24px 0}
+.ax-cross>div,.ax-cross>a{min-width:0}.ax-cross h2{margin:0 0 8px}.ax-cross p{margin:0}
+.ax-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style-position:inside;gap:10px;padding:0;margin:20px 0}
+.ax-steps li{padding:14px;background:var(--cream);border:1px solid var(--line);border-top:3px solid var(--tile);font-weight:600;overflow-wrap:break-word}
+.ax-comparison,.ax-cards,.ax-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.ax-comparison>div,.ax-card,.ax-roles>div{min-width:0;background:#fcfaf5;border:1px solid var(--line);padding:16px}
+.ax-comparison .ax-after{border-top:4px solid var(--tile);background:var(--cream)}
+.ax-comparison h3,.ax-roles h3{margin-top:0}
+.ax-pattern{padding:10px 0;border-top:1px solid var(--line)}
+.ax-pattern small{font-weight:700;color:#65422e}.ax-pattern p{margin:4px 0;overflow-wrap:break-word}
+.ax-card{margin:0;display:flex;flex-direction:column;gap:8px}
+.ax-card legend{max-width:100%;font-weight:700;padding:0 5px;overflow-wrap:break-word}
+.ax-card p{margin:0}.ax-criterion a,.ax-source-list a{text-decoration:underline;text-underline-offset:3px}
+.ax-card label{display:block;font-weight:600;margin-top:auto}
+.ax-card select{display:block;width:100%;min-width:0;max-width:100%;min-height:44px;padding:8px;border:1px solid var(--line);background:var(--paper);font:inherit;color:var(--ink)}
+.ax-page .actions button,.ax-page .actions a{min-height:44px;overflow-wrap:break-word}
+.ax-status{font-weight:600;margin:12px 0}
+.ax-review{padding:clamp(14px,3vw,24px);border:1px solid var(--line);border-top:4px solid var(--tile);margin:20px 0}
+.ax-review h3{margin-top:0}.ax-metrics{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ax-metrics>div{padding:12px;border:1px solid var(--line);background:var(--cream);min-width:0;overflow-wrap:break-word}
+.ax-metrics strong,.ax-metrics span{display:block}.ax-metrics strong{font-size:24px;line-height:1.2}.ax-metrics span{margin-top:6px;font-size:13px}
+.ax-finding{border-top:1px solid var(--line);padding:16px 0}.ax-finding h4{font-size:17px;margin:0 0 8px}.ax-finding p{margin:8px 0}
+.ax-finding dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 14px;margin:15px 0 0;overflow-wrap:break-word}
+.ax-finding dt{font-weight:700}.ax-finding dd{margin:0;min-width:0}
+.ax-match{color:#285f40;font-weight:700}.ax-review-needed{color:#97522c;font-weight:700}
+.ax-roles{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ax-source-list{padding-left:22px}.ax-source-list li{margin:8px 0}
+@media(max-width:800px){.ax-cross{flex-direction:column;align-items:flex-start}.ax-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ax-roles{grid-template-columns:1fr}}
+@media(max-width:640px){.ax-cards,.ax-comparison{grid-template-columns:minmax(0,1fr)}.ax-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.ax-finding dl{grid-template-columns:minmax(0,1fr);gap:4px}.ax-finding dd{margin-bottom:10px}.ax-cross,.ax-card{padding:16px}.ax-source-list{padding-left:18px}.ax-page button,.ax-page .cta{white-space:normal}}
+@media(max-width:360px){.ax-steps,.ax-metrics{grid-template-columns:minmax(0,1fr)}}

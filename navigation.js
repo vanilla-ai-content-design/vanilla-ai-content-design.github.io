@@ -19,7 +19,7 @@
     'business':'expertise', 'voice':'expertise', 'executive':'expertise',
     'governance':'expertise', 'contentops':'expertise', 'knowledge-engineering':'expertise',
     'observability':'expertise', 'product-strategy':'expertise',
-    'automation':'expertise', 'research':'expertise', 'about':'profile'
+    'automation':'expertise', 'research':'expertise', 'accessibility':'expertise', 'about':'profile'
   };
   function landing(hash) {
     return '/?lang=' + (isPT()?'pt':'en') + '#' + hash;
