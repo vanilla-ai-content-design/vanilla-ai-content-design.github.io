@@ -19,7 +19,7 @@
     'business':'expertise', 'voice':'expertise', 'executive':'expertise',
     'governance':'expertise', 'contentops':'expertise', 'knowledge-engineering':'expertise',
     'observability':'expertise', 'product-strategy':'expertise',
-    'automation':'expertise', 'research':'expertise', 'accessibility':'expertise', 'about':'profile'
+    'automation':'expertise', 'research':'expertise', 'accessibility':'expertise', 'about':'profile', 'evidence':'profile'
   };
   function landing(hash) {
     return '/?lang=' + (isPT()?'pt':'en') + '#' + hash;
@@ -134,6 +134,7 @@
   });
   refresh();
   window.addEventListener('hashchange',refresh);
+  window.addEventListener('vanilla:route-replaced',refresh);
   // app.js switches the language without navigation; keep action labels in sync.
   new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();

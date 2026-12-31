@@ -9,6 +9,7 @@
   const paths = {
     overview: { title: ['Portfolio overview', 'Visão geral do portfólio'], description: ['Professional background, selected work and ways to explore.', 'Trajetória profissional, trabalhos selecionados e caminhos de exploração.'], steps: [
       step('profile','Meet Marianna','Conheça Marianna','Start with my professional trajectory, areas of expertise and tools.','Comece pela minha trajetória profissional, áreas de atuação e ferramentas.'),
+      step('evidence','Find evidence relevant to your role','Encontre evidências relevantes para a vaga','Filter professional cases and independent demonstrations by expertise.','Filtre cases profissionais e demonstrações independentes por área de atuação.'),
       step('work','Check selected work','Conheça os trabalhos selecionados','Browse professional projects and the context behind each deliverable.','Explore projetos profissionais e o contexto de cada entrega.'),
       step('docs','Explore the knowledge hub','Explore a biblioteca de conhecimento','Find practical documentation and technical reference materials.','Encontre documentação prática e materiais técnicos de referência.'),
       step('playground','Try interactive demonstrations','Experimente as demonstrações interativas','Explore original portfolio labs and system demonstrations.','Explore laboratórios autorais e demonstrações de sistemas.'),
@@ -71,7 +72,7 @@
   } catch (_) {}
   const save = () => { try { sessionStorage.setItem(key, JSON.stringify(state)); } catch (_) {} };
   const activeStep = () => state ? paths[state.path].steps[state.index] : null;
-  const isActive = () => activeStep()?.hash === currentHash();
+  const isActive = () => activeStep()?.hash === currentHash() || (activeStep()?.hash === 'evidence' && currentHash().startsWith('evidence/'));
   const el = (tag, className, contents) => {
     const node = document.createElement(tag);
     if (className) node.className = className;
