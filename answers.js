@@ -780,7 +780,7 @@ const ANSWERS = [
         "At Atento, I worked on the Knowledge Assistant, a generative AI tool supporting knowledge retrieval and service agents. The legacy experience lacked mature conversational and interface writing standards. I developed user-facing and conversational content, localized it across three languages, and defined and refined prompts.",
         "I evaluated responses and failure scenarios, used findings to iterate on instructions and aligned language with the intended user experience. The delivered work established a multilingual, structured conversation and onboarding experience. I would demonstrate the process and evidence from permitted materials rather than invent numerical performance improvements."
       ],
-      "example": "See the Atento Knowledge Assistant case in Selected work for the documented scope and role."
+      "example": "Check the Atento Knowledge Assistant case in Selected work for the documented scope and role."
     },
     "pt": {
       "title": "Conte sobre um sistema de IA que você aprimorou. O que estava errado, o que mudou e qual foi o resultado?",

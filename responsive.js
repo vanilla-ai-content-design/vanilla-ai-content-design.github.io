@@ -55,7 +55,7 @@
     wrap.setAttribute('role','region');
     const stacked = regular && viewport.matches;
     wrap.classList.toggle('mobile-table-scroll',!regular);
-    wrap.dataset.mobileScrollHint = isPortuguese() ? 'Deslize para ver todas as colunas →' : 'Swipe to see all columns →';
+    wrap.dataset.mobileScrollHint = isPortuguese() ? 'Deslize para ver todas as colunas →' : 'Swipe to check all columns →';
     const caption = table.caption?.textContent.trim();
     wrap.setAttribute('aria-label',caption || (stacked ? (isPortuguese()?'Tabela de dados':'Data table') : (isPortuguese()?'Tabela de dados com rolagem':'Scrollable data table')));
     if (stacked) wrap.removeAttribute('tabindex');

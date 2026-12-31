@@ -74,7 +74,7 @@ Content Designers sempre trabalharam com contexto. Agora o contexto também prog
 
 O conteúdo deixou de ser somente output e passou também a ser input do sistema. Em um produto tradicional, escrevemos o conteúdo que o usuário verá.
 
-Em um produto com IA, também escrevemos instruções que, talvez, a pessoa usuária nunca veja, mas que influenciarão profundamente naquilo que vai receber.
+Em um produto com IA, também escrevemos instruções que, talvez, a pessoa usuária nunca possa conferir diretamente, mas que influenciarão profundamente naquilo que vai receber.
 
 System prompts, regras, exemplos, definições de tom, estruturas de resposta, taxonomias, knowledge bases e informações recuperadas durante uma interação passam a compor o comportamento do produto.
 
